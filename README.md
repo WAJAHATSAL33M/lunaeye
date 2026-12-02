@@ -1,15 +1,15 @@
-# Luna Eye — mobile-first movie platform
+# Luna Eye — mobile movie website
 
-A React/Vite mobile-style movie platform based on the supplied Luna Eye website and native-app mockups.
+React/Vite mobile-first website reconstructed from the user-supplied Luna Eye mockups.
 
-## Setup
+## Develop
 
-```bash
-npm install
-npm run dev
-npm run build
-```
+`npm install` then `npm run dev`.
 
-Cloudflare Pages: Build command `npm run build`, output directory `dist`, Node.js 22.
+## Cloudflare Pages
 
-**Demo notice:** Movie ratings, wallet balances, cryptocurrency recharge, VIP plans, referral rates, and earnings are demonstration interfaces only. No real payments, payouts, guaranteed earnings, account authentication, or 2FA provisioning are enabled. No trailer videos or GIFs were supplied.
+Connect this repository to Pages, build command `npm run build`, output `dist`, Node.js 22. Site stays phone-width on desktops. `npm run preview` runs a local preview of the production build.
+
+## Scope
+
+Home, movie discovery/details/ratings, VIP previews, task earnings, demo wallet/recharge/checkout/transfer, withdrawal setup/history, account, referrals, security, language and FAQ. Actions are frontend demonstrations; no financial transactions, paid tasks, authentication, real 2FA or actual earnings. Source PDFs are concept designs, not exact UI assets. No GIF or trailer video was supplied. Poster SVGs are original approximations; the supplied ZIP holds additional original artwork that can be incorporated for closer visual fidelity.
